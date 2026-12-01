@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="it" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giuseppina Delogu — Candidatura CNAM 2026 · Collegio XX · Personale amministrativo e tecnico EP/EQ</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts: Newsreader (Editorial Serif), Plus Jakarta Sans & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"Newsreader"', 'Georgia', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+                        mono: ['"JetBrains Mono"', 'monospace'],
+                    },
+                    colors: {
+                        paper: '#FAF9F6',
+                        surface: '#F4F1EA',
+                        ink: '#1A1918',
+                        muted: '#5C5954',
+                        borderwarm: '#E6E1D6',
+                        navy: '#1E2D3D',
+                        terracotta: '#8A3324',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        :root {
+            --bg-paper: #FAF9F6;
+            --bg-surface: #F4F1EA;
+            --text-ink: #1A1918;
+            --text-muted: #5C5954;
+            --border-warm: #E6E1D6;
+            --accent-primary: #1E2D3D;
+            --accent-secondary: #8A3324;
+        }
+
+        body {
+            background-color: var(--bg-paper);
+            color: var(--text-ink);
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            line-height: 1.68;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1, h2, h3, .font-editorial {
+            font-family: 'Newsreader', Georgia, serif;
+        }
+
+        .tab-panel {
+            animation: fadeIn 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(6px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        details > summary {
+            list-style: none;
+        }
+        details > summary::-webkit-details-marker {
+            display: none;
+        }
+        details[open] .chevron-icon {
+            transform: rotate(180deg);
+        }
+
+        ::-webkit-scrollbar {
+            width: 7px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FAF9F6;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #D5CFC2;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body class="selection:bg-terracotta selection:text-paper">
+
+    <!-- =======================================================================
+    1. STICKY TOP HEADER
+    ======================================================================= -->
+    <header class="sticky top-0 z-40 bg-paper/95 backdrop-blur-md border-b border-borderwarm">
+        <div class="max-w-6xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between gap-4">
+            <!-- Identità Candidata -->
+            <a href="#" class="flex items-center gap-3.5 group">
+                <div class="w-10 h-10 rounded-lg bg-terracotta text-paper flex items-center justify-center font-serif font-semibold text-lg tracking-tight shadow-2xs group-hover:bg-navy transition-colors">
+                    GD
+                </div>
+                <div>
+                    <div class="font-serif font-semibold text-xl leading-none text-ink tracking-tight">Giuseppina Delogu</div>
+                    <div class="text-[11px] sm:text-xs text-muted font-medium mt-1">Candidatura CNAM 2026 · Collegio XX – Personale amministrativo e tecnico EP/EQ</div>
+                </div>
+            </a>
+
+            <!-- Navigazione Desktop -->
+            <nav aria-label="Navigazione principale" class="hidden lg:flex items-center gap-6 text-[13px] font-medium text-muted">
+                <a href="#percorso" class="hover:text-terracotta transition-colors py-1">Il mio percorso</a>
+                <a href="#perche" class="hover:text-terracotta transition-colors py-1">Perché mi candido</a>
+                <a href="#impegno" class="hover:text-terracotta transition-colors py-1">Il mio impegno</a>
+                <a href="#cnam" class="hover:text-terracotta transition-colors py-1">Il CNAM</a>
+                <a href="#come-si-vota" class="hover:text-terracotta transition-colors py-1 font-semibold text-terracotta">Come si vota</a>
+            </nav>
+
+            <!-- Bottone Menu Mobile -->
+            <button id="mobile-toggle" aria-label="Apri menu di navigazione" aria-expanded="false" class="lg:hidden p-2.5 rounded-lg border border-borderwarm text-ink hover:bg-surface transition-colors">
+                <i class="fa-solid fa-bars text-base"></i>
+            </button>
+        </div>
+
+        <!-- Menu Mobile Espandibile -->
+        <div id="mobile-nav" class="hidden lg:hidden bg-surface border-b border-borderwarm px-6 py-4 space-y-2.5">
+            <a href="#percorso" class="mobile-nav-link block py-1.5 text-sm font-medium text-ink hover:text-terracotta">Il mio percorso</a>
+            <a href="#perche" class="mobile-nav-link block py-1.5 text-sm font-medium text-ink hover:text-terracotta">Perché mi candido</a>
+            <a href="#impegno" class="mobile-nav-link block py-1.5 text-sm font-medium text-ink hover:text-terracotta">Il mio impegno</a>
+            <a href="#cnam" class="mobile-nav-link block py-1.5 text-sm font-medium text-ink hover:text-terracotta">Il CNAM</a>
+            <a href="#come-si-vota" class="mobile-nav-link block py-1.5 text-sm font-semibold text-terracotta">Come si vota</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- ===================================================================
+        2. HERO SECTION
+        =================================================================== -->
+        <section class="pt-14 pb-16 md:pt-24 md:pb-24 border-b border-borderwarm">
+            <div class="max-w-6xl mx-auto px-5 sm:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-start">
+
+                    <!-- Colonna Sinistra: Titolo & Intro -->
+                    <div class="lg:col-span-7">
+                        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-borderwarm font-mono text-[11px] sm:text-xs font-medium text-terracotta tracking-tight mb-7 shadow-2xs">
+                            <span class="w-2 h-2 rounded-full bg-terracotta"></span>
+                            <span>Elezioni CNAM 2026 · Candidata Collegio XX</span>
+                        </div>
+
+                        <h1 class="font-serif text-4xl sm:text-5xl md:text-[54px] leading-[1.09] tracking-tight text-ink font-normal mb-6">
+                            Più partecipazione. <em class="italic font-normal text-terracotta">Più rappresentanza.</em>
+                        </h1>
+
+                        <p class="text-sm sm:text-base font-medium text-ink/85 mb-4 leading-relaxed">
+                            Collegio XX — Personale amministrativo e tecnico EP/EQ · Direttrice di Ragioneria, Conservatorio di Musica di Cagliari.
+                        </p>
+
+                        <p class="text-sm sm:text-base text-muted font-normal leading-relaxed mb-9 max-w-2xl">
+                            Per contribuire a dare ascolto alle competenze del personale amministrativo e tecnico, valorizzarne il ruolo e favorire il confronto sulle trasformazioni che interessano l'organizzazione e la governance delle istituzioni AFAM.
+                        </p>
+
+                        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5">
+                            <a href="#impegno" class="inline-flex items-center justify-center gap-2.5 bg-terracotta hover:bg-[#72281B] text-paper px-6 py-3.5 rounded-xl text-sm font-semibold transition-all shadow-xs">
+                                <span>Leggi il mio impegno</span>
+                                <i class="fa-solid fa-arrow-down text-xs"></i>
+                            </a>
+                            <a href="#come-si-vota" class="inline-flex items-center justify-center gap-2.5 bg-white hover:bg-surface text-ink border border-borderwarm px-6 py-3.5 rounded-xl text-sm font-semibold transition-all">
+                                <span>Come si vota (14–16 Dicembre)</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Colonna Destra: Profile Card -->
+                    <aside class="lg:col-span-5">
+                        <div class="bg-white rounded-2xl p-6 sm:p-8 border border-borderwarm shadow-xs">
+                            <div class="flex items-start justify-between gap-4 pb-5 mb-5 border-b border-borderwarm">
+                                <div>
+                                    <span class="font-mono text-[11px] uppercase tracking-wider text-terracotta font-medium">Profilo Candidata</span>
+                                    <h2 class="font-serif text-2xl sm:text-3xl text-ink mt-1">Giuseppina Delogu</h2>
+                                    <p class="text-xs sm:text-sm text-muted mt-1 leading-snug">
+                                        Direttrice di Ragioneria · Conservatorio di Musica di Cagliari
+                                    </p>
+                                </div>
+                                <div class="w-11 h-11 rounded-xl bg-surface border border-borderwarm flex items-center justify-center shrink-0 text-terracotta">
+                                    <i class="fa-solid fa-landmark text-base"></i>
+                                </div>
+                            </div>
+
+                            <!-- Badge Pills Milestones -->
+                            <div class="space-y-3">
+                                <div class="text-xs font-semibold uppercase tracking-wider text-muted mb-2">Tappe e incarichi chiave</div>
+
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-terracotta/10 text-terracotta border border-terracotta/20 text-xs font-semibold">
+                                        <i class="fa-solid fa-award text-[11px]"></i>
+                                        Direttrice di Ragioneria dal dicembre 2007 (Cagliari)
+                                    </span>
+
+                                    <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface text-ink border border-borderwarm text-xs font-medium">
+                                        <i class="fa-regular fa-calendar-check text-muted text-[11px]"></i>
+                                        Nel settore AFAM dal 2003
+                                    </span>
+
+                                    <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface text-ink border border-borderwarm text-xs font-medium">
+                                        <i class="fa-solid fa-graduation-cap text-muted text-[11px]"></i>
+                                        Laureata in Economia e Commercio
+                                    </span>
+
+                                    <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface text-ink border border-borderwarm text-xs font-medium">
+                                        <i class="fa-solid fa-users-gear text-muted text-[11px]"></i>
+                                        Organismo Paritetico per l'Innovazione (OPI) AFAM
+                                    </span>
+
+                                    <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface text-ink border border-borderwarm text-xs font-medium">
+                                        <i class="fa-solid fa-handshake text-muted text-[11px]"></i>
+                                        Rappresentanza sindacale e confronto nazionale
+                                    </span>
+                                </div>
+                            </div>
+
+                            <div class="mt-6 pt-4 border-t border-borderwarm flex items-center justify-between text-xs text-muted">
+                                <span>Collegio elettorale: <strong class="text-ink">Collegio XX</strong></span>
+                                <span class="font-mono px-2.5 py-0.5 rounded-md bg-surface border border-borderwarm text-ink">Personale EP/EQ</span>
+                            </div>
+                        </div>
+                    </aside>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================
+        3. KEY METRICS STRIP
+        =================================================================== -->
+        <section id="metriche" aria-label="Tappe chiave del percorso" class="bg-navy text-paper py-12 sm:py-14 border-b border-borderwarm">
+            <div class="max-w-6xl mx-auto px-5 sm:px-8">
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-10">
+                    <div class="border-l-2 border-terracotta pl-4">
+                        <div class="font-serif text-4xl sm:text-5xl font-medium tracking-tight">
+                            <span class="counter" data-target="2003" data-plain="true">2003</span>
+                        </div>
+                        <div class="text-xs sm:text-sm text-stone-300 mt-1.5 font-normal leading-snug">
+                            Ingresso e attività lavorativa nel settore AFAM
+                        </div>
+                    </div>
+
+                    <div class="border-l-2 border-terracotta pl-4">
+                        <div class="font-serif text-4xl sm:text-5xl font-medium tracking-tight">
+                            <span class="counter" data-target="2007" data-plain="true">2007</span>
+                        </div>
+                        <div class="text-xs sm:text-sm text-stone-300 mt-1.5 font-normal leading-snug">
+                            Dal dicembre 2007 Direttrice di Ragioneria del Conservatorio di Musica di Cagliari
+                        </div>
+                    </div>
+
+                    <div class="border-l-2 border-terracotta pl-4">
+                        <div class="font-serif text-4xl sm:text-5xl font-medium tracking-tight">
+                            OPI
+                        </div>
+                        <div class="text-xs sm:text-sm text-stone-300 mt-1.5 font-normal leading-snug">
+                            Componente dell'Organismo Paritetico per l'Innovazione AFAM (Commissione Innovazione)
+                        </div>
+                    </div>
+
+                    <div class="border-l-2 border-terracotta pl-4">
+                        <div class="font-serif text-4xl sm:text-5xl font-medium tracking-tight">
+                            XX
+                        </div>
+                        <div class="text-xs sm:text-sm text-stone-300 mt-1.5 font-normal leading-snug">
+                            Collegio XX · Personale amministrativo e tecnico EP/EQ
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================
+        4. SEZIONE "IL MIO PERCORSO" & AMBITI DI ESPERIENZA
+        =================================================================== -->
+        <section id="percorso" class="py-20 md:py-28 border-b border-borderwarm">
+            <div class="max-w-6xl mx-auto px-5 sm:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-start">
+
+                    <!-- Colonna Sinistra: Il mio percorso (testo integrale dalla brochure) -->
+                    <div class="lg:col-span-7">
+                        <span class="font-mono text-xs uppercase tracking-widest text-terracotta font-medium">Profilo ed Esperienza</span>
+                        <h2 class="font-serif text-3xl sm:text-4xl text-ink mt-2 mb-6 leading-tight">
+                            Il mio percorso
+                        </h2>
+
+                        <div class="space-y-4 text-sm sm:text-base text-muted leading-relaxed">
+                            <p>
+                                Laureata in <strong class="text-ink font-semibold">Economia e Commercio</strong>, lavoro nel settore <strong class="text-ink font-semibold">AFAM dal 2003</strong> e dal <strong class="text-ink font-semibold">dicembre 2007</strong> ricopro il ruolo di <strong class="text-ink font-semibold">Direttrice di Ragioneria del Conservatorio di Musica di Cagliari</strong>.
+                            </p>
+                            <p>
+                                Ho maturato esperienza nella <strong class="text-ink font-semibold">gestione economico-finanziaria</strong>, nella <strong class="text-ink font-semibold">programmazione e nei bilanci</strong>, nella <strong class="text-ink font-semibold">contrattazione integrativa</strong>, nei <strong class="text-ink font-semibold">progetti nazionali ed europei</strong> e nell'<strong class="text-ink font-semibold">innovazione dei processi amministrativi</strong>.
+                            </p>
+                            <p>
+                                Ho partecipato ad attività di <strong class="text-ink font-semibold">rappresentanza sindacale</strong> e a momenti di <strong class="text-ink font-semibold">confronto nazionale</strong>. Ho inoltre fatto parte dell'<strong class="text-ink font-semibold">Organismo Paritetico per l'Innovazione (OPI) AFAM</strong>, partecipando ai lavori della <strong class="text-ink font-semibold">Commissione Innovazione</strong>.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Colonna Destra: Ambiti di competenza maturati -->
+                    <div class="lg:col-span-5">
+                        <div class="bg-white rounded-2xl p-6 sm:p-8 border border-borderwarm shadow-xs">
+                            <span class="font-mono text-[11px] uppercase tracking-wider text-terracotta font-medium">Competenze</span>
+                            <h3 class="font-serif text-2xl text-ink mt-1 mb-6">Ambiti di esperienza nel settore AFAM</h3>
+
+                            <div class="space-y-4">
+                                <!-- Area 1 -->
+                                <div class="bg-paper p-4 sm:p-5 rounded-xl border border-borderwarm">
+                                    <div class="flex items-center gap-3 mb-2">
+                                        <div class="w-8 h-8 rounded-lg bg-terracotta/10 text-terracotta flex items-center justify-center shrink-0">
+                                            <i class="fa-solid fa-coins text-xs"></i>
+                                        </div>
+                                        <h4 class="font-semibold text-sm text-ink">Gestione economico-finanziaria e bilanci</h4>
+                                    </div>
+                                    <p class="text-xs text-muted leading-relaxed">
+                                        Direttrice di Ragioneria dal dicembre 2007 al Conservatorio di Musica di Cagliari, con esperienza nella programmazione e nei bilanci.
+                                    </p>
+                                </div>
+
+                                <!-- Area 2 -->
+                                <div class="bg-paper p-4 sm:p-5 rounded-xl border border-borderwarm">
+                                    <div class="flex items-center gap-3 mb-2">
+                                        <div class="w-8 h-8 rounded-lg bg-terracotta/10 text-terracotta flex items-center justify-center shrink-0">
+                                            <i class="fa-solid fa-gears text-xs"></i>
+                                        </div>
+                                        <h4 class="font-semibold text-sm text-ink">Innovazione dei processi e progetti</h4>
+                                    </div>
+                                    <p class="text-xs text-muted leading-relaxed">
+                                        Esperienza nei progetti nazionali ed europei, nell'innovazione dei processi amministrativi e nella Commissione Innovazione dell'OPI AFAM.
+                                    </p>
+                                </div>
+
+                                <!-- Area 3 -->
+                                <div class="bg-paper p-4 sm:p-5 rounded-xl border border-borderwarm">
+                                    <div class="flex items-center gap-3 mb-2">
+                                        <div class="w-8 h-8 rounded-lg bg-terracotta/10 text-terracotta flex items-center justify-center shrink-0">
+                                            <i class="fa-solid fa-handshake text-xs"></i>
+                                        </div>
+                                        <h4 class="font-semibold text-sm text-ink">Contrattazione e rappresentanza</h4>
+                                    </div>
+                                    <p class="text-xs text-muted leading-relaxed">
+                                        Esperienza nella contrattazione integrativa, nelle attività di rappresentanza sindacale e nei tavoli di confronto nazionale.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================
+        5. SEZIONE "PERCHÉ MI CANDIDO" — EDITORIAL MANIFESTO BANNER
+        =================================================================== -->
+        <section id="perche" class="py-20 md:py-24 border-b border-borderwarm bg-surface/60">
+            <div class="max-w-5xl mx-auto px-5 sm:px-8">
+                <div class="bg-white rounded-3xl p-8 sm:p-12 md:p-14 border border-borderwarm shadow-xs relative overflow-hidden">
+                    <div class="flex items-center gap-3 mb-5">
+                        <span class="w-10 h-1 bg-terracotta rounded-full"></span>
+                        <span class="font-mono text-xs uppercase tracking-widest text-terracotta font-medium">Perché mi candido</span>
+                    </div>
+
+                    <h2 class="font-serif text-3xl sm:text-4xl md:text-[42px] text-ink leading-tight mb-6">
+                        Valorizzare le competenze e il ruolo del personale amministrativo e tecnico
+                    </h2>
+
+                    <p class="text-base sm:text-lg text-ink/90 leading-relaxed">
+                        Per contribuire a dare ascolto alle competenze del personale amministrativo e tecnico, valorizzarne il ruolo e favorire il confronto sulle trasformazioni che interessano l'organizzazione e la governance delle istituzioni AFAM.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================
+        6. SEZIONE "IL MIO IMPEGNO" — UNA GOVERNANCE PIÙ PARTECIPATA
+        =================================================================== -->
+        <section id="impegno" class="py-20 md:py-28 border-b border-borderwarm">
+            <div class="max-w-6xl mx-auto px-5 sm:px-8">
+                <div class="max-w-3xl mb-10">
+                    <span class="font-mono text-xs uppercase tracking-widest text-terracotta font-medium">Il mio impegno</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl text-ink mt-2 mb-3">
+                        Più partecipazione. Più rappresentanza.
+                    </h2>
+                    <p class="text-sm sm:text-base text-muted">
+                        La proposta programmatica per il Collegio XX nel Consiglio Nazionale per l’Alta Formazione Artistica e Musicale.
+                    </p>
+                </div>
+
+                <!-- Card Principale Impegno -->
+                <div class="bg-white rounded-2xl p-6 sm:p-10 border border-borderwarm shadow-xs">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                        <div class="lg:col-span-7">
+                            <div class="font-mono text-xs uppercase tracking-widest text-terracotta mb-2">Linea programmatica</div>
+                            <h3 class="font-serif text-2xl sm:text-3xl text-ink mb-4">Una governance più partecipata</h3>
+
+                            <div class="space-y-4 text-sm sm:text-base text-muted leading-relaxed">
+                                <p>
+                                    Ritengo importante promuovere una riflessione sulla partecipazione del personale amministrativo e tecnico alla governance delle istituzioni AFAM.
+                                </p>
+                                <div class="p-5 rounded-xl bg-paper border-l-4 border-terracotta text-ink">
+                                    <strong class="font-semibold">La mia proposta:</strong> estendere anche al personale amministrativo e tecnico la possibilità di partecipare all'elezione del Direttore e di esprimere rappresentanti eletti negli organi di governo delle istituzioni.
+                                </div>
+                                <p>
+                                    È una prospettiva di riforma che richiede interventi normativi e regolamentari nelle sedi competenti. Nel rispetto delle funzioni consultive del CNAM, vorrei contribuire a portare queste esigenze nel confronto istituzionale.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="lg:col-span-5">
+                            <div class="bg-surface p-6 sm:p-7 rounded-2xl border border-borderwarm">
+                                <i class="fa-solid fa-quote-left text-terracotta text-xl mb-3 block"></i>
+                                <p class="font-serif italic text-xl text-ink leading-snug mb-4">
+                                    “Nel rispetto delle funzioni consultive del CNAM, vorrei contribuire a portare queste esigenze nel confronto istituzionale.”
+                                </p>
+                                <div class="font-mono text-[11px] font-medium text-muted uppercase tracking-wider">Giuseppina Delogu · Collegio XX</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================
+        7. SEZIONE "QUADRO ISTITUZIONALE" & BOX "COME SI VOTA"
+        =================================================================== -->
+        <section id="cnam" class="py-20 md:py-28 bg-surface/60">
+            <div class="max-w-6xl mx-auto px-5 sm:px-8">
+                <div class="max-w-3xl mb-12">
+                    <span class="font-mono text-xs uppercase tracking-widest text-terracotta font-medium">Quadro Istituzionale</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl text-ink mt-2 mb-3">
+                        Il CNAM e il Collegio XX
+                    </h2>
+                    <p class="text-sm sm:text-base text-muted leading-relaxed">
+                        Il Consiglio Nazionale per l’Alta Formazione Artistica e Musicale (CNAM) è l’organo consultivo e propositivo del Ministero dell’Università e della Ricerca (MUR) per l’intero sistema AFAM, istituito ai sensi dell’art. 3 della Legge 21 dicembre 1999, n. 508.
+                    </p>
+                </div>
+
+                <!-- 3-Column Institutional Info Block -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+                    <!-- Card 1 -->
+                    <div class="bg-white p-7 rounded-2xl border border-borderwarm shadow-2xs">
+                        <div class="w-11 h-11 rounded-xl bg-navy text-paper flex items-center justify-center font-serif text-xl font-semibold mb-5">
+                            27
+                        </div>
+                        <h3 class="font-serif text-2xl text-ink mb-2.5">27 componenti</h3>
+                        <p class="text-sm text-muted leading-relaxed">
+                            Composto dai rappresentanti elettivi dei docenti, degli studenti e del personale tecnico-amministrativo delle istituzioni AFAM, oltre ai componenti designati.
+                        </p>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="bg-white p-7 rounded-2xl border border-borderwarm shadow-2xs">
+                        <div class="w-11 h-11 rounded-xl bg-navy text-paper flex items-center justify-center font-serif text-xl font-semibold mb-5">
+                            4
+                        </div>
+                        <h3 class="font-serif text-2xl text-ink mb-2.5">Mandato di 4 anni</h3>
+                        <p class="text-sm text-muted leading-relaxed">
+                            I componenti restano in carica per un quadriennio, esercitando funzioni consultive e propositive sugli atti normativi e regolamentari del sistema AFAM.
+                        </p>
+                    </div>
+
+                    <!-- Card 3: Il Collegio XX -->
+                    <div class="bg-white p-7 rounded-2xl border border-terracotta/30 shadow-2xs">
+                        <div class="w-11 h-11 rounded-xl bg-terracotta text-paper flex items-center justify-center font-serif text-lg font-semibold mb-5">
+                            XX
+                        </div>
+                        <h3 class="font-serif text-2xl text-ink mb-2.5">Collegio XX</h3>
+                        <p class="text-sm text-muted leading-relaxed">
+                            Rappresentanza elettiva del <strong class="text-ink">Collegio XX — Personale amministrativo e tecnico EP/EQ</strong> delle istituzioni dell'Alta Formazione Artistica e Musicale.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- BOX DEDICATO: COME SI VOTA -->
+                <div id="come-si-vota" class="bg-navy text-paper rounded-3xl p-7 sm:p-10 shadow-sm border border-navy mb-8">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                        <div class="lg:col-span-7">
+                            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-terracotta text-paper font-mono text-xs font-medium mb-4">
+                                <i class="fa-solid fa-check-to-slot"></i>
+                                <span>Elezioni CNAM 2026 · Collegio XX</span>
+                            </div>
+                            <h3 class="font-serif text-3xl sm:text-4xl text-paper mb-3">
+                                Come si vota
+                            </h3>
+                            <p class="text-sm sm:text-base text-stone-200 leading-relaxed mb-3">
+                                <strong class="text-white font-semibold">Voto online: 14 – 16 Dicembre 2026</strong> · <strong class="text-white font-semibold">Collegio XX Personale amministrativo e tecnico EP/EQ</strong>.
+                            </p>
+                            <p class="text-xs sm:text-sm text-stone-300 leading-relaxed">
+                                Per orari, modalità di accesso e autenticazione, consultare le istruzioni ufficiali pubblicate dal Ministero.
+                            </p>
+                        </div>
+
+                        <div class="lg:col-span-5">
+                            <div class="bg-white/10 backdrop-blur-xs rounded-2xl p-5 sm:p-6 border border-white/15 space-y-4">
+                                <div class="flex items-start gap-3.5">
+                                    <div class="w-9 h-9 rounded-lg bg-terracotta text-paper flex items-center justify-center shrink-0 mt-0.5">
+                                        <i class="fa-regular fa-calendar text-sm"></i>
+                                    </div>
+                                    <div>
+                                        <div class="font-mono text-[11px] uppercase tracking-wider text-stone-300">Date di voto</div>
+                                        <div class="text-sm font-semibold text-white">14 – 16 Dicembre 2026 · Voto online</div>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-start gap-3.5">
+                                    <div class="w-9 h-9 rounded-lg bg-terracotta text-paper flex items-center justify-center shrink-0 mt-0.5">
+                                        <i class="fa-solid fa-users text-sm"></i>
+                                    </div>
+                                    <div>
+                                        <div class="font-mono text-[11px] uppercase tracking-wider text-stone-300">Collegio</div>
+                                        <div class="text-sm font-semibold text-white">Collegio XX – Personale amministrativo e tecnico EP/EQ</div>
+                                    </div>
+                                </div>
+
+                                <div class="pt-2">
+                                    <a href="https://afam.mur.gov.it/CNAM/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 w-full bg-terracotta hover:bg-[#72281B] text-paper px-5 py-3 rounded-xl text-xs sm:text-sm font-semibold transition-all">
+                                        <span>Informazioni ufficiali: afam.mur.gov.it/CNAM/</span>
+                                        <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Box Ufficiale Riferimenti MUR -->
+                <div class="bg-white p-5 sm:p-6 rounded-2xl border border-borderwarm flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs sm:text-sm">
+                    <div class="text-muted">
+                        <strong class="text-ink">Informazioni ufficiali:</strong> Consulta il portale elettorale del Ministero dell’Università e della Ricerca per istruzioni e aggiornamenti sulle elezioni CNAM 2026.
+                    </div>
+                    <div class="flex flex-wrap items-center gap-3 shrink-0">
+                        <a href="https://afam.mur.gov.it/CNAM/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-terracotta font-semibold hover:underline">
+                            <span>afam.mur.gov.it/CNAM/</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-[11px]"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- =======================================================================
+    8. CLEAN INSTITUTIONAL FOOTER
+    ======================================================================= -->
+    <footer class="bg-ink text-stone-300 py-14 border-t border-stone-800">
+        <div class="max-w-6xl mx-auto px-5 sm:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-10 border-b border-stone-800">
+                <!-- Colonna 1: Identità -->
+                <div class="md:col-span-5">
+                    <div class="flex items-center gap-3 mb-3">
+                        <span class="w-8 h-8 rounded-md bg-terracotta text-paper flex items-center justify-center font-serif font-semibold text-sm">GD</span>
+                        <span class="font-serif text-2xl text-paper">Giuseppina Delogu</span>
+                    </div>
+                    <p class="text-xs sm:text-sm text-stone-400 leading-relaxed max-w-md">
+                        Candidata alle Elezioni CNAM 2026 per il <strong class="text-stone-200 font-medium">Collegio XX — Personale amministrativo e tecnico EP/EQ</strong>.
+                    </p>
+                    <div class="mt-4 text-xs text-stone-400">
+                        Direttrice di Ragioneria · Conservatorio di Musica di Cagliari
+                    </div>
+                </div>
+
+                <!-- Colonna 2: Navigazione rapida -->
+                <div class="md:col-span-3">
+                    <div class="font-mono text-xs uppercase tracking-widest text-stone-400 mb-3">Sezioni</div>
+                    <ul class="space-y-2 text-xs sm:text-sm">
+                        <li><a href="#percorso" class="hover:text-paper transition-colors">Il mio percorso</a></li>
+                        <li><a href="#perche" class="hover:text-paper transition-colors">Perché mi candido</a></li>
+                        <li><a href="#impegno" class="hover:text-paper transition-colors">Il mio impegno</a></li>
+                        <li><a href="#cnam" class="hover:text-paper transition-colors">Il CNAM e il Collegio XX</a></li>
+                        <li><a href="#come-si-vota" class="hover:text-paper transition-colors">Come si vota</a></li>
+                    </ul>
+                </div>
+
+                <!-- Colonna 3: Fonti istituzionali -->
+                <div class="md:col-span-4">
+                    <div class="font-mono text-xs uppercase tracking-widest text-stone-400 mb-3">Elezioni CNAM 2026</div>
+                    <ul class="space-y-2 text-xs text-stone-400">
+                        <li>• Voto online: 14 – 16 Dicembre 2026</li>
+                        <li>• Collegio XX · Personale amministrativo e tecnico EP/EQ</li>
+                        <li>• <a href="https://afam.mur.gov.it/CNAM/" target="_blank" rel="noopener noreferrer" class="underline hover:text-paper">afam.mur.gov.it/CNAM/</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-stone-500">
+                <div>Grazie per l'attenzione e per il sostegno che vorrete accordarmi — Giuseppina Delogu · CNAM 2026 · Collegio XX.</div>
+                <a href="#" class="text-stone-400 hover:text-paper transition-colors">Torna all’inizio ↑</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- =======================================================================
+         VANILLA JAVASCRIPT (Menu Mobile, Contatori KPI)
+    ======================================================================= -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            /* 1. MENU MOBILE */
+            const mobileToggle = document.getElementById('mobile-toggle');
+            const mobileNav = document.getElementById('mobile-nav');
+            const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+            if (mobileToggle && mobileNav) {
+                mobileToggle.addEventListener('click', () => {
+                    const isHidden = mobileNav.classList.toggle('hidden');
+                    mobileToggle.setAttribute('aria-expanded', String(!isHidden));
+                });
+
+                mobileLinks.forEach(link => {
+                    link.addEventListener('click', () => {
+                        mobileNav.classList.add('hidden');
+                        mobileToggle.setAttribute('aria-expanded', 'false');
+                    });
+                });
+            }
+
+            /* 2. ANIMAZIONE CONTATORI METRICHE ALLO SCROLL */
+            const counters = document.querySelectorAll('.counter');
+            let countersAnimated = false;
+
+            const animateCounters = () => {
+                if (countersAnimated) return;
+                countersAnimated = true;
+
+                counters.forEach(counter => {
+                    const isPlain = counter.getAttribute('data-plain') === 'true';
+                    const target = parseInt(counter.getAttribute('data-target'), 10);
+                    const suffix = counter.getAttribute('data-suffix') || '';
+
+                    if (isPlain) {
+                        counter.textContent = target + suffix;
+                        return;
+                    }
+
+                    const duration = 1100;
+                    const startTime = performance.now();
+
+                    const updateCount = (currentTime) => {
+                        const elapsed = currentTime - startTime;
+                        const progress = Math.min(elapsed / duration, 1);
+                        const easeProgress = 1 - Math.pow(1 - progress, 3);
+                        const currentVal = Math.floor(easeProgress * target);
+
+                        counter.textContent = currentVal + (progress === 1 ? suffix : '');
+
+                        if (progress < 1) {
+                            requestAnimationFrame(updateCount);
+                        } else {
+                            counter.textContent = target + suffix;
+                        }
+                    };
+
+                    requestAnimationFrame(updateCount);
+                });
+            };
+
+            const metricsSection = document.getElementById('metriche');
+            if (metricsSection && 'IntersectionObserver' in window) {
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            animateCounters();
+                            observer.disconnect();
+                        }
+                    });
+                }, { threshold: 0.25 });
+                observer.observe(metricsSection);
+            } else {
+                animateCounters();
+            }
+        });
+    </script>
+</body>
+</html>
